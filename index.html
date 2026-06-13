@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GTFreij AB</title>
+    <meta name="description" content="GTFreij AB – Karlskrona, Sverige.">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        :root { --brand: #c5602e; --brand-dark: #a44e24; --ink: #1a1a1a; --muted: #5c5c5c; --bg: #f9f9f9; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--ink);
+            line-height: 1.7;
+        }
+        header {
+            background: var(--brand);
+            color: #fff;
+            padding: 64px 24px 56px;
+            text-align: center;
+        }
+        .logo {
+            width: 64px; height: 64px;
+            margin: 0 auto 20px;
+            border-radius: 16px;
+            background: rgba(255,255,255,0.18);
+            display: flex; align-items: center; justify-content: center;
+            font-size: 28px; font-weight: 800; letter-spacing: -1px;
+        }
+        header h1 { font-size: 32px; font-weight: 800; letter-spacing: -0.5px; }
+        header p { font-size: 16px; opacity: 0.9; margin-top: 10px; max-width: 520px; margin-left: auto; margin-right: auto; }
+        .container { max-width: 720px; margin: 0 auto; padding: 56px 24px 72px; }
+        section { margin-bottom: 48px; }
+        h2 { font-size: 20px; font-weight: 700; color: var(--brand); margin-bottom: 14px; }
+        p.lead { font-size: 17px; color: var(--muted); }
+        .app-card {
+            display: flex; align-items: center; gap: 18px;
+            background: #fff; border: 1px solid #ececec; border-radius: 16px;
+            padding: 20px 22px; text-decoration: none; color: inherit;
+            transition: box-shadow 0.15s, transform 0.15s;
+        }
+        .app-card:hover { box-shadow: 0 6px 24px rgba(0,0,0,0.07); transform: translateY(-1px); }
+        .app-icon {
+            width: 56px; height: 56px; border-radius: 13px; flex-shrink: 0;
+            background: linear-gradient(135deg, var(--brand), var(--brand-dark));
+            display: flex; align-items: center; justify-content: center;
+            color: #fff; font-size: 26px;
+        }
+        .app-card h3 { font-size: 17px; font-weight: 700; }
+        .app-card span { font-size: 14px; color: var(--muted); }
+        .contact a { color: var(--brand); text-decoration: none; font-weight: 600; }
+        .contact a:hover { text-decoration: underline; }
+        address { font-style: normal; color: var(--muted); font-size: 15px; }
+        footer {
+            border-top: 1px solid #e5e5e5; background: #fff;
+            text-align: center; padding: 28px 24px; color: #999; font-size: 13px;
+        }
+        footer a { color: #999; }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">GT</div>
+        <h1>GTFreij AB</h1>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>Om oss</h2>
+            <p class="lead">GTFreij AB är ett svenskt bolag baserat i Karlskrona.</p>
+        </section>
+
+        <section>
+            <h2>Appar</h2>
+            <a class="app-card" href="https://gtfreij.github.io/payday-privacy">
+                <div class="app-icon">&#128181;</div>
+                <div>
+                    <h3>PayDay</h3>
+                    <span>Skanna, kategorisera och sammanställ kvitton inför redovisningen. För iPhone.</span>
+                </div>
+            </a>
+        </section>
+
+        <section class="contact">
+            <h2>Kontakt</h2>
+            <p>E-post: <a href="mailto:gustav@tollerud.se">gustav@tollerud.se</a></p>
+            <address>
+                GTFreij AB<br>
+                Östra Köpmansgatan 36<br>
+                371 14 Karlskrona<br>
+                Sverige
+            </address>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2026 GTFreij AB &middot; <a href="https://gtfreij.github.io/payday-privacy">Integritetspolicy</a>
+    </footer>
+</body>
+</html>
